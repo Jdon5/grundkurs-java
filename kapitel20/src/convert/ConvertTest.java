@@ -28,8 +28,5 @@ public class ConvertTest {
         System.out.println("List -> Set: " + set);
         System.out.println("Set -> List: " + list2);
 
-        
-        
-
     }
 }
