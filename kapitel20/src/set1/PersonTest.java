@@ -18,15 +18,17 @@ public class PersonTest {
         personenSet.add(p2);
 
 
-        // ohne equals und hashCode: beide landen im Set
+        // ohne equals und hashCode: beide landen im Set 
         PersonOhne p01 = new PersonOhne("Jerome", 12);
         PersonOhne p02 = new PersonOhne("Jerome", 12);
         Set<PersonOhne> personenOhneSet = new HashSet<>();
         personenOhneSet.add(p01);
         personenOhneSet.add(p02);
 
+
         System.out.println(personenSet);
         System.out.println(personenOhneSet);
+
 
 
     }
